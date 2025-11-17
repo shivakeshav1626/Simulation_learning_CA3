@@ -1,0 +1,5 @@
+[
+  {"id":1,"title":"Todo App","description":"A simple todo app built with React and local storage."},
+  {"id":2,"title":"Weather Dashboard","description":"A weather dashboard that fetches data from an external API and displays forecasts."},
+  {"id":3,"title":"Portfolio Site","description":"This portfolio site showcasing projects and a blog, built with Next.js App Router."}
+]

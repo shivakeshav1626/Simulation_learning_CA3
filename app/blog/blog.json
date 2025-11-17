@@ -1,0 +1,5 @@
+[
+  {"id":1,"title":"Learning Next.js App Router","excerpt":"Notes on how I built an app using the Next.js App Router and static rendering."},
+  {"id":2,"title":"My First Project","excerpt":"A walkthrough of the first project I built while learning React."},
+  {"id":3,"title":"Deployment Tips","excerpt":"Helpful tips for deploying small Next.js apps and handling static content."}
+]

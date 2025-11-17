@@ -1,0 +1,19 @@
+:root{
+  --bg:#f7f7fb;
+  --card:#ffffff;
+  --accent:#0b5fff;
+  --muted:#666666;
+}
+html,body{height:100%;margin:0;font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial}
+body{background:var(--bg);color:#111}
+main{max-width:900px;margin:2rem auto;padding:1rem}
+header{background:var(--card);box-shadow:0 1px 3px rgba(0,0,0,0.06);padding:1rem}
+nav a{margin-right:1rem;color:var(--accent);text-decoration:none;font-weight:600}
+.hero{display:flex;gap:1.5rem;align-items:center}
+.profile{width:120px;height:120px;border-radius:10px;object-fit:cover}
+.card{background:var(--card);padding:1rem;border-radius:8px;box-shadow:0 1px 2px rgba(0,0,0,0.04);margin-bottom:1rem}
+.projects-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem}
+.project-title{font-weight:700}
+form label{display:block;margin-top:0.75rem}
+form input,form textarea{width:100%;padding:0.5rem;border:1px solid #ddd;border-radius:6px}
+button{background:var(--accent);color:#fff;border:none;padding:0.6rem 1rem;border-radius:6px;cursor:pointer;margin-top:0.75rem}
